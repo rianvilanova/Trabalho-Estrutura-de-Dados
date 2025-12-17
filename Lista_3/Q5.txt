@@ -1,0 +1,31 @@
+1. Inserir 52 como filho esquerdo de 54 (que é filho direito de 50).
+
+    2. Verificação de Balanceamento:
+
+        Nó 50: Esquerda (48, h=1), Direita (54-52, h=2). Diferença 1. OK.
+
+        Nó 44: Esquerda (17, h=1), Direita (50-54-52, h=3). Diferença -2. Desbalanceado.
+
+    3. Correção (Rotação):
+
+        O nó desbalanceado é 44. O filho direito (50) está "pesado para a direita" (Right-Right Case, pois a altura vem de 54).
+
+        Ação: Rotação Simples à Esquerda no nó 44.
+
+    4. Estrutura Resultante:
+
+        O nó 50 sobe para ser o novo pai.
+
+        44 vira filho esquerdo de 50.
+
+        54 continua filho direito de 50.
+
+Árvore Final (Desenho Lógico):
+
+        62
+       /  \
+     50    78
+    /  \     \
+  44    54    88
+ /  \   /
+17  48 52

@@ -1,0 +1,15 @@
+Exercício 4: Inserção em BST
+
+Chaves: 30, 40, 24, 58, 48, 26, 11, 13.
+
+Estrutura Final:
+
+      30
+     /  \
+   24    40
+  /  \     \
+11   26     58
+  \        /
+  13      48
+
+Processo: 30 é raiz. 40 vai p/ direita. 24 p/ esquerda. 58 direita de 40. 48 esquerda de 58. 26 direita de 24. 11 esquerda de 24. 13 direita de 11.

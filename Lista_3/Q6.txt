@@ -1,0 +1,34 @@
+1. Remover 62. Substituir pelo sucessor (menor dos maiores) ou antecessor. Vamos usar o sucessor: 78 (pois 78 não tem filho esquerdo no diagrama b).
+
+    2. 78 sobe para a raiz. O filho direito de 78 (88) sobe.
+
+    3. Nova Raiz: 78.
+
+        Esquerda: 44 (filhos 17, 50(48, 54)). Altura = 3.
+
+        Direita: 88. Altura = 1.
+
+        Balanceamento na raiz (78): 3−1=2. Desbalanceado.
+
+    4. Correção:
+
+        Filho esquerdo (44) tem balanceamento: Esq(1), Dir(2) -> -1. (Pesado à direita).
+
+        Caso Esquerda-Direita (LR).
+
+        Ação: Rotação Dupla (Esquerda em 44, depois Direita em 78). Ou "içar" o neto 50.
+
+    5. Estrutura Resultante:
+
+        50 vira a nova raiz global.
+
+        44 vira filho esquerdo de 50.
+
+        78 vira filho direito de 50.
+
+Árvore Final:
+        50
+       /  \
+     44    78
+    /  \   /  \
+  17   48 54  88
